@@ -6,8 +6,12 @@ Copie e cole o bloco abaixo na IA que vai integrar este repositório no jogo:
 Integre as animações do repositório https://github.com/veov8698-spec/karate-aniamcoes-lutas-.git no meu jogo de luta.
 
 Antes de alterar qualquer arquivo:
-1. Leia README.md e ANIMATIONS_MANIFEST.json na raiz do repositório.
-2. Separe claramente os 2 formatos:
+1. Leia README.md, ANIMATIONS_MANIFEST.json e MODELS_MANIFEST.json na raiz do repositório.
+2. Modelos 3D disponíveis em models/:
+   - models/touro_sosay_yoyama.glb (11.37 MB, já rigado com 50 ossos Tripo quadrúpede, sem animações).
+   - models/sosai_boss.glb (5.71 MB, 100k tris, texturas 2K, sem rig — otimizado para WebGL/Three.js; precisa de rigging antes de aplicar animações).
+   - models/source/SOSAI_BOSS.fbx (109.43 MB via Git LFS — fonte original 1.49M faces / 4K).
+3. Separe claramente os 2 formatos de animação:
    - glb/ (5 arquivos prontos para Three.js/GLTFLoader, esqueleto de 66 ossos estilo UE4: root, pelvis, spine_01..03, neck_01, Head...).
      Nota: glb/finalizacao.glb contém internamente o clipe "Block_-_right_low" (2.867s) — confirme visualmente antes de usá-lo como finalização.
    - ueanim/ (92 arquivos UEFORMAT/UEANIM do FreeflowCombatSystem). Use Blender + add-on UEFormat (io_scene_ueformat) para convertê-los para GLB/FBX ou para o banco binário de quatérnios do jogo antes do runtime.

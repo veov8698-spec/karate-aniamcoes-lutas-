@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/veov8698-spec/karate-aniamcoes-lutas-",
+  "models": [
+    {
+      "path": "models/touro_sosay_yoyama.glb",
+      "originalFileName": "touro sosay yoyama.glb",
+      "format": "glb",
+      "sizeMB": 11.37,
+      "rigged": true,
+      "boneCount": 50,
+      "animations": [],
+      "vertices": 11717,
+      "texturesEmbedded": 3,
+      "notes": "Modelo 3D do touro já rigado (esqueleto Tripo quadrúpede com 50 ossos: tripo::Root, Spine_0..2, Head_0..2 e 4 membros). Sem clipes de animação embutidos."
+    },
+    {
+      "path": "models/sosai_boss.glb",
+      "originalFileName": "SOSAI BOSS.fbx (otimizado via Blender 5.2)",
+      "format": "glb",
+      "sizeMB": 5.71,
+      "rigged": false,
+      "boneCount": 0,
+      "animations": [],
+      "vertices": 121016,
+      "triangles": 100000,
+      "texturesEmbedded": "2048x2048 (Base Color, Normal, Metallic, Roughness, JPEG q88)",
+      "notes": "Versão pronta para jogos/WebGL otimizada a partir do FBX original (1.49M faces -> 100k faces). Precisa de rigging (ex.: Mixamo / UE4 Mannequin / Auto-Rig) antes de receber animações."
+    },
+    {
+      "path": "models/source/SOSAI_BOSS.fbx",
+      "originalFileName": "SOSAI BOSS.fbx",
+      "format": "fbx (Git LFS)",
+      "sizeMB": 109.43,
+      "rigged": false,
+      "boneCount": 0,
+      "animations": [],
+      "vertices": 935476,
+      "triangles": 1492908,
+      "texturesEmbedded": "4096x4096 (Image_0, Image_2, Metallic, Roughness)",
+      "notes": "Arquivo-fonte original em altíssima resolução (armazenado via Git LFS por exceder o limite de 100 MB do GitHub)."
+    }
+  ]
+}

@@ -2,8 +2,19 @@
 
 Pacote organizado com **97 arquivos de animação** (**17.53 MB**), pronto para integração por outra IA ou desenvolvedor em jogos de luta (Three.js, Unreal Engine, Unity ou Godot).
 
-- Catálogo legível por máquina: [`ANIMATIONS_MANIFEST.json`](./ANIMATIONS_MANIFEST.json)
+- Catálogo de animações (JSON): [`ANIMATIONS_MANIFEST.json`](./ANIMATIONS_MANIFEST.json)
+- Catálogo de modelos 3D (JSON): [`MODELS_MANIFEST.json`](./MODELS_MANIFEST.json)
 - Prompt pronto para outra IA integrar: [`PROMPT_PARA_IA.md`](./PROMPT_PARA_IA.md)
+
+## Modelos 3D (`models/`)
+
+| Arquivo | Origem | Formato | Tamanho | Rig | Detalhes |
+|---|---|---|---:|---|---|
+| `models/touro_sosay_yoyama.glb` | `touro sosay yoyama.glb` | GLB | 11.37 MB | 50 ossos (Tripo quadrúpede) | `11.717` verts, `3` texturas PBR embutidas, sem animações |
+| `models/sosai_boss.glb` | `SOSAI BOSS.fbx` (otimizado) | GLB | 5.71 MB | Sem rig | `100.000` tris (`121.016` verts), texturas `2048×2048` embutidas — pronto para rig/WebGL |
+| `models/source/SOSAI_BOSS.fbx` | `SOSAI BOSS.fbx` (original) | FBX (Git LFS) | 109.43 MB | Sem rig | `1.492.908` faces (`935.476` verts), texturas `4096×4096` (requer `git lfs pull`) |
+
+> **Nota sobre `SOSAI BOSS.fbx`**: por ter `109.43 MB` (acima do limite de `100 MB` do GitHub), o FBX original está armazenado em **Git LFS** (`models/source/SOSAI_BOSS.fbx`), e uma versão pronta para jogos (`models/sosai_boss.glb`, `5.71 MB`, `100k` tris, texturas `2K`) foi incluída diretamente para uso imediato.
 
 ## Estrutura de Pastas
 
