@@ -1,0 +1,1204 @@
+{
+  "repository": "https://github.com/veov8698-spec/karate-aniamcoes-lutas-",
+  "generatedAt": "2026-12-15T21:24:56.108Z",
+  "totalFiles": 97,
+  "totalSizeMB": 17.53,
+  "countsByFormat": {
+    "glb": 5,
+    "ueanim": 92
+  },
+  "countsByCategory": {
+    "counters": 16,
+    "enemy_attack": 2,
+    "finishers": 6,
+    "ground_takedown": 4,
+    "heavy_object_throw": 2,
+    "hit_reactions": 11,
+    "movement_combat": 10,
+    "strikes_long_range_back": 6,
+    "strikes_long_range_front": 4,
+    "strikes_long_range_left": 8,
+    "strikes_long_range_right": 8,
+    "strikes_off_the_wall_left": 4,
+    "strikes_off_the_wall_right": 4,
+    "locomotion_demo": 7,
+    "glb_kicks": 4,
+    "glb_block_or_finisher": 1
+  },
+  "notes": [
+    "Arquivos .glb possuem 66 ossos compatíveis com UE4 Mannequin (root, pelvis, spine_01..03, neck_01, Head, ...).",
+    "Arquivos .ueanim estão no formato binário UEFORMAT/UEANIM (podem ser importados no Blender usando o add-on UEFormat ou convertidos para FBX/GLB).",
+    "Pares com sufixo _A / _B em combat_counters e combat_finishers representam respectivamente atacante (_A) e reação da vítima (_B).",
+    "Arquivos AM_* (AnimMontage) e AS_* (AnimSequence) do FreeflowCombatSystem foram ambos preservados; para retargeting limpo em WebGL/Three.js, prefira os arquivos AS_* (um por movimento, evitando duplicar o par AM_*)."
+  ],
+  "animations": [
+    {
+      "path": "ueanim/combat_counters/AM_CounterBack_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterBack_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 53022,
+      "md5": "a38f9571",
+      "ueType": "AnimMontage",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterBack_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterBack_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 78538,
+      "md5": "a2ab8f9e",
+      "ueType": "AnimMontage",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterFront_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterFront_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 38757,
+      "md5": "4118bedd",
+      "ueType": "AnimMontage",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterFront_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterFront_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 48437,
+      "md5": "d6b308e8",
+      "ueType": "AnimMontage",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterLeft_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterLeft_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 55438,
+      "md5": "dae0dbd5",
+      "ueType": "AnimMontage",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterLeft_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterLeft_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 41218,
+      "md5": "43a6b792",
+      "ueType": "AnimMontage",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterRight_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterRight_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 47201,
+      "md5": "d0285fa5",
+      "ueType": "AnimMontage",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AM_CounterRight_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AM_CounterRight_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 49905,
+      "md5": "0475b4fb",
+      "ueType": "AnimMontage",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterBack_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterBack_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 53022,
+      "md5": "c4edf9f6",
+      "ueType": "AnimSequence",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterBack_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterBack_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 78538,
+      "md5": "44a7d950",
+      "ueType": "AnimSequence",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterFront_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterFront_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 38757,
+      "md5": "19fa652a",
+      "ueType": "AnimSequence",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterFront_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterFront_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 48437,
+      "md5": "e27152bf",
+      "ueType": "AnimSequence",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterLeft_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterLeft_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 55438,
+      "md5": "52e79db0",
+      "ueType": "AnimSequence",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterLeft_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterLeft_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 41218,
+      "md5": "0e2a8499",
+      "ueType": "AnimSequence",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterRight_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterRight_A.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 47201,
+      "md5": "89ce0764",
+      "ueType": "AnimSequence",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_counters/AS_CounterRight_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Counter/AS_CounterRight_B.ueanim",
+      "format": "ueanim",
+      "category": "counters",
+      "sizeBytes": 49905,
+      "md5": "a7612bff",
+      "ueType": "AnimSequence",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_enemy_attack/AM_GuardPunch.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/EnemyAttack/AM_GuardPunch.ueanim",
+      "format": "ueanim",
+      "category": "enemy_attack",
+      "sizeBytes": 28997,
+      "md5": "856cc8cc",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_enemy_attack/AS_GuardPunch.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/EnemyAttack/AS_GuardPunch.ueanim",
+      "format": "ueanim",
+      "category": "enemy_attack",
+      "sizeBytes": 28997,
+      "md5": "5e7e46a0",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/AM_Lunge.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/AM_Lunge.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 44912,
+      "md5": "b6808248",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/AS_Lunge.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/AS_Lunge.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 44912,
+      "md5": "915d8f08",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/unarmed/AM_Finisher_01_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/Unarmed/EnemyUnarmed/AM_Finisher_01_A.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 164189,
+      "md5": "8c47e501",
+      "ueType": "AnimMontage",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/unarmed/AM_Finisher_01_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/Unarmed/EnemyUnarmed/AM_Finisher_01_B.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 170213,
+      "md5": "353cfabc",
+      "ueType": "AnimMontage",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/unarmed/AS_Finisher_01_A.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/Unarmed/EnemyUnarmed/AS_Finisher_01_A.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 164189,
+      "md5": "46f372c5",
+      "ueType": "AnimSequence",
+      "pairRole": "attacker",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_finishers/unarmed/AS_Finisher_01_B.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Finishers/Unarmed/EnemyUnarmed/AS_Finisher_01_B.ueanim",
+      "format": "ueanim",
+      "category": "finishers",
+      "sizeBytes": 170213,
+      "md5": "3f91afab",
+      "ueType": "AnimSequence",
+      "pairRole": "victim",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_ground_takedown/AM_GroundTakedownJump.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/GroundTakedown/AM_GroundTakedownJump.ueanim",
+      "format": "ueanim",
+      "category": "ground_takedown",
+      "sizeBytes": 63332,
+      "md5": "363e2883",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_ground_takedown/AM_GroundTakedownPunch.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/GroundTakedown/AM_GroundTakedownPunch.ueanim",
+      "format": "ueanim",
+      "category": "ground_takedown",
+      "sizeBytes": 84263,
+      "md5": "d9672c59",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_ground_takedown/AS_GroundTakedownJump.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/GroundTakedown/AS_GroundTakedownJump.ueanim",
+      "format": "ueanim",
+      "category": "ground_takedown",
+      "sizeBytes": 63332,
+      "md5": "7cf8aea3",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_ground_takedown/AS_GroundTakedownPunch.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/GroundTakedown/AS_GroundTakedownPunch.ueanim",
+      "format": "ueanim",
+      "category": "ground_takedown",
+      "sizeBytes": 84263,
+      "md5": "b8bdd9db",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_heavy_throw/AM_HeavyObjectThrow.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HeavyObjectThrow/AM_HeavyObjectThrow.ueanim",
+      "format": "ueanim",
+      "category": "heavy_object_throw",
+      "sizeBytes": 108320,
+      "md5": "daa153af",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_heavy_throw/AS_HeavyObjectThrow.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HeavyObjectThrow/AS_HeavyObjectThrow.ueanim",
+      "format": "ueanim",
+      "category": "heavy_object_throw",
+      "sizeBytes": 108320,
+      "md5": "c63d6213",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AM_Falling.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AM_Falling.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 50329,
+      "md5": "ccee6fd8",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AM_GroundTakedownJumpReaction.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AM_GroundTakedownJumpReaction.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 36930,
+      "md5": "cf028c37",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AM_GroundTakedownPunchReaction.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AM_GroundTakedownPunchReaction.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 64221,
+      "md5": "aed50e4e",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AM_HitReact_Light.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AM_HitReact_Light.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 37114,
+      "md5": "511bbce9",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AM_StandUp.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AM_StandUp.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 76761,
+      "md5": "8ab52abc",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_Falling.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_Falling.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 50329,
+      "md5": "929708a2",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_GroundTakedownJumpReaction.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_GroundTakedownJumpReaction.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 36930,
+      "md5": "881afc69",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_GroundTakedownPunchReaction.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_GroundTakedownPunchReaction.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 64221,
+      "md5": "33ddca79",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_Grounded_Loop.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_Grounded_Loop.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 90119,
+      "md5": "24ccfa63",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_HitReact_Light.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_HitReact_Light.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 37114,
+      "md5": "e7d95e1c",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/combat_hit_reactions/AS_StandUp.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/HitReactions/AS_StandUp.ueanim",
+      "format": "ueanim",
+      "category": "hit_reactions",
+      "sizeBytes": 76761,
+      "md5": "a96fe8d1",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Idle.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Idle.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 77466,
+      "md5": "d3f22322",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Idle_PreviewMesh.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Idle_PreviewMesh.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 64182,
+      "md5": "7e6acb22",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_WalkLeft.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_WalkLeft.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 28154,
+      "md5": "4316f5e5",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_Back.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_Back.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 27901,
+      "md5": "5caf2663",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_BackLeft.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_BackLeft.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 27849,
+      "md5": "32ab866d",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_BackRight.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_BackRight.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 27952,
+      "md5": "11959f7f",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_Forward.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_Forward.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 28726,
+      "md5": "0f7a346d",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_ForwardLeft.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_ForwardLeft.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 28618,
+      "md5": "c568929b",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_ForwardRight.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_ForwardRight.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 28621,
+      "md5": "768ef111",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/movement_combat/AS_Enemy_Walk_Right.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Movement/AS_Enemy_Walk_Right.ueanim",
+      "format": "ueanim",
+      "category": "movement_combat",
+      "sizeBytes": 26444,
+      "md5": "841d8230",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AM_LongStrike_Back_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AM_LongStrike_Back_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 82492,
+      "md5": "4b95896b",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AM_LongStrike_Back_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AM_LongStrike_Back_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 41140,
+      "md5": "2eddc34c",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AM_LongStrike_Back_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AM_LongStrike_Back_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 89396,
+      "md5": "3a9a0412",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AS_LongStrike_Back_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AS_LongStrike_Back_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 82492,
+      "md5": "1460b338",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AS_LongStrike_Back_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AS_LongStrike_Back_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 41140,
+      "md5": "e1e2f56b",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/back/AS_LongStrike_Back_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Back/AS_LongStrike_Back_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_back",
+      "sizeBytes": 89396,
+      "md5": "d384b48e",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/front/AM_LongStrike_Front_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Front/AM_LongStrike_Front_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_front",
+      "sizeBytes": 72824,
+      "md5": "469491d0",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/front/AM_LongStrike_Front_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Front/AM_LongStrike_Front_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_front",
+      "sizeBytes": 85176,
+      "md5": "41d02c05",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/front/AS_LongStrike_Front_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Front/AS_LongStrike_Front_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_front",
+      "sizeBytes": 72824,
+      "md5": "e1f68f49",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/front/AS_LongStrike_Front_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Front/AS_LongStrike_Front_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_front",
+      "sizeBytes": 85176,
+      "md5": "fc8e808b",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AM_LongStrike_Left_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AM_LongStrike_Left_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 49240,
+      "md5": "872df578",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AM_LongStrike_Left_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AM_LongStrike_Left_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 43936,
+      "md5": "b6a21f30",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AM_LongStrike_Left_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AM_LongStrike_Left_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 85188,
+      "md5": "b5d376c3",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AM_LongStrike_Left_04.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AM_LongStrike_Left_04.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 70628,
+      "md5": "dbc94750",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AS_LongStrike_Left_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AS_LongStrike_Left_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 49240,
+      "md5": "e2793bf9",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AS_LongStrike_Left_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AS_LongStrike_Left_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 43936,
+      "md5": "d45ee33a",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AS_LongStrike_Left_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AS_LongStrike_Left_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 85188,
+      "md5": "67153179",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/left/AS_LongStrike_Left_04.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Left/AS_LongStrike_Left_04.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_left",
+      "sizeBytes": 70628,
+      "md5": "f91ff87d",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AM_LongStrike_Right_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AM_LongStrike_Right_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 46632,
+      "md5": "ca45b071",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AM_LongStrike_Right_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AM_LongStrike_Right_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 29772,
+      "md5": "61605680",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AM_LongStrike_Right_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AM_LongStrike_Right_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 76992,
+      "md5": "0d0d7ce9",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AM_LongStrike_Right_04.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AM_LongStrike_Right_04.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 90916,
+      "md5": "b3f7c255",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AS_LongStrike_Right_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AS_LongStrike_Right_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 46632,
+      "md5": "6d44b568",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AS_LongStrike_Right_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AS_LongStrike_Right_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 29772,
+      "md5": "59a9c144",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AS_LongStrike_Right_03.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AS_LongStrike_Right_03.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 76992,
+      "md5": "540270f6",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_long_range/right/AS_LongStrike_Right_04.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/LongRange/Right/AS_LongStrike_Right_04.ueanim",
+      "format": "ueanim",
+      "category": "strikes_long_range_right",
+      "sizeBytes": 90916,
+      "md5": "31f8a353",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/left/AM_WallStrike_Left_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Left/AM_WallStrike_Left_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_left",
+      "sizeBytes": 80037,
+      "md5": "bd96d3d2",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/left/AM_WallStrike_Left_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Left/AM_WallStrike_Left_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_left",
+      "sizeBytes": 67829,
+      "md5": "9f460156",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/left/AS_WallStrike_Left_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Left/AS_WallStrike_Left_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_left",
+      "sizeBytes": 80037,
+      "md5": "8d79109c",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/left/AS_WallStrike_Left_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Left/AS_WallStrike_Left_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_left",
+      "sizeBytes": 67829,
+      "md5": "5158f894",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/right/AM_WallStrike_Right_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Right/AM_WallStrike_Right_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_right",
+      "sizeBytes": 85785,
+      "md5": "8eb4ef14",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/right/AM_WallStrike_Right_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Right/AM_WallStrike_Right_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_right",
+      "sizeBytes": 74441,
+      "md5": "eaca1baf",
+      "ueType": "AnimMontage",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/right/AS_WallStrike_Right_01.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Right/AS_WallStrike_Right_01.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_right",
+      "sizeBytes": 85785,
+      "md5": "1457d481",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/strikes_off_the_wall/right/AS_WallStrike_Right_02.ueanim",
+      "originalPath": "FreeflowCombatSystem/Animations/Anims/Strikes/Unarmed/OffTheWall/Right/AS_WallStrike_Right_02.ueanim",
+      "format": "ueanim",
+      "category": "strikes_off_the_wall_right",
+      "sizeBytes": 74441,
+      "md5": "100e0bd1",
+      "ueType": "AnimSequence",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonIdle.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonIdle.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 49338,
+      "md5": "6808b559",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonJump_End.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonJump_End.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 8262,
+      "md5": "c0d86b1f",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonJump_Loop.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonJump_Loop.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 16245,
+      "md5": "d4300cef",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonJump_Start.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonJump_Start.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 13056,
+      "md5": "7154dde6",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonRun.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonRun.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 15379,
+      "md5": "5a227a31",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPersonWalk.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPersonWalk.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 23694,
+      "md5": "7216fbda",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "ueanim/locomotion_mannequin_demo/ThirdPerson_Jump.ueanim",
+      "originalPath": "FreeflowCombatSystem/Demo/Mannequin/Animations/ThirdPerson_Jump.ueanim",
+      "format": "ueanim",
+      "category": "locomotion_demo",
+      "sizeBytes": 8253,
+      "md5": "daec491b",
+      "ueType": "Anim",
+      "pairRole": "solo",
+      "ueHeader": "UEFORMAT/UEANIM"
+    },
+    {
+      "path": "glb/Kick.glb",
+      "originalPath": "Kick.glb",
+      "format": "glb",
+      "category": "glb_kicks",
+      "sizeBytes": 2508516,
+      "md5": "944b1938",
+      "glb": {
+        "boneCount": 66,
+        "sampleBones": [
+          "root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "neck_01",
+          "Head",
+          "head_leaf",
+          "clavicle_l",
+          "upperarm_l"
+        ],
+        "anims": [
+          {
+            "name": "Kick",
+            "channels": 67,
+            "durationSec": 1.067
+          }
+        ]
+      },
+      "suggestedUse": "Ataque de chute/joelhada (Three.js/WebGL direto)"
+    },
+    {
+      "path": "glb/Kick_-_crescent_left.glb",
+      "originalPath": "Kick_-_crescent_left.glb",
+      "format": "glb",
+      "category": "glb_kicks",
+      "sizeBytes": 2574304,
+      "md5": "c82e87ff",
+      "glb": {
+        "boneCount": 66,
+        "sampleBones": [
+          "root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "neck_01",
+          "Head",
+          "head_leaf",
+          "clavicle_l",
+          "upperarm_l"
+        ],
+        "anims": [
+          {
+            "name": "Kick_-_crescent_left",
+            "channels": 67,
+            "durationSec": 2.7
+          }
+        ]
+      },
+      "suggestedUse": "Ataque de chute/joelhada (Three.js/WebGL direto)"
+    },
+    {
+      "path": "glb/Kick_-_knee_strike.glb",
+      "originalPath": "Kick_-_knee_strike.glb",
+      "format": "glb",
+      "category": "glb_kicks",
+      "sizeBytes": 2497748,
+      "md5": "945f1c3f",
+      "glb": {
+        "boneCount": 66,
+        "sampleBones": [
+          "root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "neck_01",
+          "Head",
+          "head_leaf",
+          "clavicle_l",
+          "upperarm_l"
+        ],
+        "anims": [
+          {
+            "name": "Kick_-_knee_strike",
+            "channels": 67,
+            "durationSec": 0.8
+          }
+        ]
+      },
+      "suggestedUse": "Ataque de chute/joelhada (Three.js/WebGL direto)"
+    },
+    {
+      "path": "glb/Kick_-_lead_roundhouse_right.glb",
+      "originalPath": "Kick_-_lead_roundhouse_right.glb",
+      "format": "glb",
+      "category": "glb_kicks",
+      "sizeBytes": 2597120,
+      "md5": "119b4489",
+      "glb": {
+        "boneCount": 66,
+        "sampleBones": [
+          "root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "neck_01",
+          "Head",
+          "head_leaf",
+          "clavicle_l",
+          "upperarm_l"
+        ],
+        "anims": [
+          {
+            "name": "Kick_-_lead_roundhouse_right",
+            "channels": 67,
+            "durationSec": 3.267
+          }
+        ]
+      },
+      "suggestedUse": "Ataque de chute/joelhada (Three.js/WebGL direto)"
+    },
+    {
+      "path": "glb/finalizacao.glb",
+      "originalPath": "finalizacao .glb",
+      "format": "glb",
+      "category": "glb_block_or_finisher",
+      "sizeBytes": 2581004,
+      "md5": "6c6a1362",
+      "glb": {
+        "boneCount": 66,
+        "sampleBones": [
+          "root",
+          "pelvis",
+          "spine_01",
+          "spine_02",
+          "spine_03",
+          "neck_01",
+          "Head",
+          "head_leaf",
+          "clavicle_l",
+          "upperarm_l"
+        ],
+        "anims": [
+          {
+            "name": "Block_-_right_low",
+            "channels": 67,
+            "durationSec": 2.867
+          }
+        ]
+      },
+      "suggestedUse": "Block/defesa baixa (verificar visualmente antes de usar como finalização)",
+      "note": "Nome original: 'finalizacao .glb' (tinha espaço no fim). Nome interno do clipe glTF: 'Block_-_right_low'."
+    }
+  ]
+}
